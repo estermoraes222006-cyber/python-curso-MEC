@@ -1,0 +1,77 @@
+Guia Completo da Função print() em Python
+🔹 O que é o print()
+É a função usada para mostrar mensagens na tela.
+
+Exemplo:
+
+python
+print("Olá, mundo!")
+➡ Saída:
+
+Code
+Olá, mundo!
+🔹 Espaços em branco
+Fora das aspas → não atrapalham:
+
+python
+print     (   "Oi"   )
+➡ Saída: Oi
+
+Dentro das aspas → aparecem na mensagem:
+
+python
+print("Oi     gente")
+➡ Saída: Oi gente
+
+🔹 Vários textos no mesmo print()
+Você pode passar várias mensagens separadas por vírgula:
+
+python
+print("Bom", "dia", "pessoal!")
+➡ Saída: Bom dia pessoal!  
+👉 O Python coloca um espaço automático entre cada mensagem.
+
+🔹 Parâmetro sep
+Muda o separador entre mensagens:
+
+python
+print("Bom", "dia", "pessoal!", sep="---")
+➡ Saída: Bom---dia---pessoal!
+
+🔹 Parâmetro end
+Por padrão, cada print() termina com uma quebra de linha (ENTER).
+
+Isso faz cada mensagem aparecer em uma linha diferente:
+
+python
+print("Oi")
+print("Tudo bem?")
+➡ Saída:
+
+Code
+Oi
+Tudo bem?
+Podemos trocar o final da linha:
+
+python
+print("Oi", end=" ")
+print("Tudo bem?")
+➡ Saída: Oi Tudo bem?
+
+🔹 Misturando sep e end
+python
+print("Python", "é", "legal", sep="---", end="!!!")
+➡ Saída: Python---é---legal!!!
+
+🔹 Tipos de argumentos
+Posicionais → são as frases/mensagens, passadas só pela ordem:
+
+python
+print("Bom", "dia", "pessoal!")
+Nomeados (keyword arguments) → são os comandos extras com nome e =:
+
+python
+print("Bom", "dia", "pessoal!", sep="---", end="!!!")
+⚠️ Regra importante:
+👉 Primeiro vêm as frases (posicionais), depois os comandos (nomeados).
+Se inverter, dá erro.
